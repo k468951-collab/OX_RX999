@@ -1,9 +1,12 @@
 plugins {
-    id("com.android.application")version "8.2.0"
-    id("org.jetbrains.kotlin.android")version "1.9.22"
-    id("org.jetbrains.kotlin.plugin.compose") id("org.jetbrains.kotlin.plugin.compose")
-
+    id("com.android.application") plugins {
+    id("com.android.application") version "8.2.0"
+    id("org.jetbrains.kotlin.android") version "1.9.22"
+    id("org.jetbrains.kotlin.plugin.compose")
 }
+
+    id("org.jetbrains.kotlin.android")
+    id("org.jetbrains.kotlin.plugin.compose") 
 
 android {
     namespace = "com.example.gamehub"
